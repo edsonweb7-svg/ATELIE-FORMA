@@ -10,7 +10,7 @@ Substitua o arquivo `public/images/planta-3d-studio.jpg` (ou qualquer imagem em 
 
 ```bash
 # 1. Instale as dependências
-npm install
+npm install --legacy-peer-deps
 
 # 2. Gere o build estático pronto para subdiretório na pasta dist/
 npm run build
