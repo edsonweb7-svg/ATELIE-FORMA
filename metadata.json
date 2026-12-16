@@ -1,0 +1,8 @@
+{
+  "name": "Atelier Forma — Móveis Planejados em São Paulo",
+  "description": "Marcenaria sob medida de alto padrão em São Paulo para studios, apartamentos compactos e residências. Projetos 3D, corte CNC milimétrico e entrega rápida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,11 +1,22 @@
-<div align="center">
+# Atelier Forma — Móveis Planejados em São Paulo
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Landing page 100% estática construída com **Vite + React + TypeScript + Tailwind CSS**, configurada com `base: './'` e caminhos relativos (`./images/...`) para publicação direta no **GitHub Pages** (incluindo subdiretórios como `usuario.github.io/repositorio/`).
 
-  <h1>Built with AI Studio</h2>
+## Personalizar a imagem da planta 3D
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+Substitua o arquivo `public/images/planta-3d-studio.jpg` (ou qualquer imagem em `public/images/`) mantendo o mesmo nome — o site já exibe um fallback arquitetônico elegante caso alguma imagem seja removida.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Publicar no GitHub Pages em 3 comandos
 
-</div>
+```bash
+# 1. Instale as dependências
+npm install
+
+# 2. Gere o build estático pronto para subdiretório na pasta dist/
+npm run build
+
+# 3. Publique a pasta dist/ na branch gh-pages
+npx gh-pages -d dist
+```
+
+No GitHub, acesse **Settings → Pages**, selecione a branch **`gh-pages`** (pasta `/ (root)`) e salve.
